@@ -1,5 +1,7 @@
 # Codex Reset MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-suvadadepolo-blip-codex-reset-mcp-4bf35c15/badge.svg)](https://www.tensorblock.co/mcp/servers/github-suvadadepolo-blip-codex-reset-mcp-4bf35c15)
+
 [![smithery badge](https://smithery.ai/badge/suvadadepolo/codex-reset)](https://smithery.ai/servers/suvadadepolo/codex-reset)
 
 Read-only facts about OpenAI Codex usage-limit resets, served by [codex-reset.com](https://codex-reset.com/) over the Model Context Protocol.
